@@ -70,6 +70,18 @@
 }
 
 
+@article{dabier_benchmarking_2026,
+	title = {Benchmarking {Hyperspectral} {Foundation} {Models} for {Hyperspectral} {Unmixing}},
+	url = {http://arxiv.org/abs/2609.28283},
+	abstract = {Several foundation models dedicated to hyperspectral images have recently been made available. These models are trained on large unlabeled datasets and exhibit strong performance on many hyperspectral imaging tasks, such as classification or denoising. Nonetheless, their performance for hyperspectral unmixing -- the task of separating mixed spectra of overlapping materials in a hyperspectral image -- remain understudied. This might partly be due to the fact that most of them rely on vision transformer backbones, including patchification, leading to a feature resolution problem. While hyperspectral unmixing already arises from the low resolution of hyperspectral images, this patchification step potentially makes the problem even more ill-posed. Therefore, in this work, we aim to answer two questions: 1) how do foundation models perform in hyperspectral unmixing?; 2) how to tackle the feature-level loss of resolution? To answer the first question, we benchmark foundation models for unmixing, showing that they can reach state-of-the-art performance on four hyperspectral unmixing datasets. To answer the second question, we compare several feature upsampling approaches and empirically show that using a simple one can lead to high performance results. The code is available at https://gitlab.telecom-paris.fr/ring/hfm-hsu.git.},
+	journal = {IEEE Geoscience and Remote Sensing Letters},
+	author = {Dabier, Edgard and Kervazo, Christophe and Gori, Pietro and Tupin, Florence},
+	abbr = {IEEE GRSL},
+	year = {2026}
+}
+
+
+
 @inproceedings{dabier_nnaeu_2026,
 	title = {{nnAEU}: {A} {Simple} and {Efficient} {CNN}-{Autoencoder} for {Hyperspectral} {Unmixing}},
 	abstract = {Deep learning-based hyperspectral unmixing (HSU) has followed a trajectory of increasing architectural complexity, from simple autoencoders to transformers and, most recently, Mamba-based models, each claiming to advance the state of the art. Contrary to this trend, we propose a lightweight CNNbased autoencoder, coined “Not New Autoencoder Unmixing” (nnAEU). It is derived from the backbone of UNMamba (2025) through a pruning study that removes the Mamba component entirely. nnAEU uses less than 10 times fewer parameters than UNMamba, and far fewer than other transformerand GAN-based methods, while outperforming them in accuracy. We provide a complete, minimal, reproducible code, available athttps://gitlab.telecom-paris.fr/ring/nnAEU.git.},
